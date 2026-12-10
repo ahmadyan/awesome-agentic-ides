@@ -60,6 +60,7 @@ Task-first tools that plan work, assign it to agents, and track it through revie
 
 - [Agent Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) - Plans, runs, and supervises teams of coding agents from planning to merge, with any agent harness and a worktree per task. Open source (Apache-2.0).
 - [Kandev](https://github.com/kdlbs/kandev) - Kanban board and development environment for running tasks in parallel, orchestrating agents, and reviewing their changes. Open source (AGPL-3.0).
+- [ProPR](https://propr.dev/) - Self-hosted web dashboard that runs coding agents in parallel in separate Docker containers and Git worktrees, turning labeled GitHub issues into reviewable pull requests. Open source (Apache-2.0).
 - [Traycer](https://github.com/traycerai/traycer) - Orchestration app that runs several agents in parallel on your existing provider subscriptions, with shared memory between them. Open source (MIT).
 - [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) - Kanban board that hands each card to Claude Code, Codex, or another agent in its own worktree. The project has announced that it is sunsetting. Open source (Apache-2.0).
 - [Zeron](https://github.com/zeronsh/zeron) - Local-first control plane for Claude Code, Codex, Cursor, Devin, Hermes Agent, Pi, and other agents, with optional multi-device sync and a headless mode. Open source (MIT).
