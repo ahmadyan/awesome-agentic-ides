@@ -69,6 +69,7 @@ Task-first tools that plan work, assign it to agents, and track it through revie
 Terminals, multiplexers, and TUIs for keeping many agent sessions alive and visible.
 
 - [Agent Deck](https://github.com/asheshgoplani/agent-deck) - Go TUI that manages Claude Code, Gemini CLI, and other agent sessions from one screen. Open source (MIT).
+- [agent manager](https://github.com/wainmann/agent-manager) - Local terminal app that connects to your existing subscriptions and tools and runs coding agent CLIs such as Claude Code, Codex, OpenCode and Gemini CLI side by side in persistent tmux sessions, with live status, quick prompt and diff review. Open source (Apache-2.0).
 - [Agent of Empires](https://github.com/agent-of-empires/agent-of-empires) - Session manager for Linux and macOS that runs agents in persistent sessions across branches, with optional worktree or container isolation and a web view. Open source (MIT).
 - [Claude Squad](https://github.com/smtg-ai/claude-squad) - Terminal app that pairs each Claude Code, Codex, OpenCode, or Aider session with a tmux session and a Git worktree. Open source (AGPL-3.0).
 - [cmux](https://github.com/manaflow-ai/cmux) - Ghostty-based terminal with vertical tabs that show each workspace's branch and ports, notifications when an agent needs you, and a scriptable browser. macOS. Open source (GPL-3.0-or-later).
