@@ -22,6 +22,7 @@ Editors built around agents that read, plan, and change a codebase.
 
 - [Cursor](https://cursor.com) - Anysphere's AI-first editor, with an Agents Window for running agents across repositories, worktrees, remote machines, and the cloud. Proprietary.
 - [Devin Desktop](https://devin.ai/desktop) - Cognition's editor for planning, delegating, and reviewing work from local and cloud agents; it was formerly Windsurf, and windsurf.com now redirects here. Proprietary.
+- [Ergo](https://github.com/tudor-22/Ergo) - Local-first desktop AI workspace for chat, coding, deep research and browser automation. Runs local LLMs (Ollama, LM Studio, llama.cpp, vLLM) or cloud providers, with computer use, persistent memory and MCP support. macOS. Open source (Apache-2.0).
 - [Google Antigravity](https://antigravity.google) - Google's agentic development platform, with a desktop IDE for macOS, Windows, and Linux plus a CLI and an SDK. Proprietary.
 - [JetBrains Air](https://www.jetbrains.com/air/) - JetBrains' workspace for building software with agents, designed to host the agents you already use and any agent that speaks ACP. Proprietary.
 - [Kiro](https://kiro.dev) - AWS's spec-driven IDE, which turns prompts into executable specs and runs parallel agents across large codebases. Proprietary.
